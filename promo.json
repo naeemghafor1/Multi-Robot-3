@@ -1,6 +1,20 @@
 {
   "apps": [
     {
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
+    },
+    {
+      "name": "Multi Robot Transform",
+      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
+      "targetAsin": "B07FCL4QXV",
+      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
+    },
+    {
       "name": "bus Racing MP",
       "packageName": "com.sh.bus.drive.school",
       "targetAsin": "B0DJ6MLS94",
@@ -34,27 +48,6 @@
       "targetAsin": "B0FGVSMGYN",
       "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
       "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
-    },
-    {
-      "name": "Superhero Ninja MP",
-      "packageName": "com.appcoreacs.iphone5slockscreenpro",
-      "targetAsin": "B00KG4T83A",
-      "storeUrl": "https://www.amazon.com/HeroMan-Ninja-Rescue-Mission-game/dp/B00KG4T83A",
-      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
-    },
-    {
-      "name": "Multi Robot Transform",
-      "packageName": "com.kick.multi.robot.transformers.game.war.robots",
-      "targetAsin": "B07FCL4QXV",
-      "storeUrl": "https://www.amazon.com/Survival-Transform-Champions-Transforming-Transformation/dp/B07FCL4QXV",
-      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
-    },
-   {
-      "name": "Tractor Farming MP",
-      "packageName": "com.hs.farming.tractor.game",
-      "targetAsin": "B0DJKCNXBV",
-      "storeUrl": "https://www.amazon.com/Farming-Tractor-Driving-Harvest-Simulator/dp/B0DJKCNXBV",
-      "rewardedVideoURL": "https://files.catbox.moe/isyhb0.mp4"
     }
-  ]
+    ]
 }
