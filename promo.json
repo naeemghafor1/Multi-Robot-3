@@ -1,67 +1,60 @@
 {
   "apps": [
     {
-      "name": "Car Driving Simulator OL",
-      "packageName": "com.dts.car.driving.simulator",
-      "targetAsin": "B0GFNKG9XL",
-      "storeUrl": "https://www.amazon.com/OL-Games-Driving-Simulator-Game/dp/B0GFNKG9XL",
-      "rewardedVideoURL": "https://files.catbox.moe/6bmh8p.mp4"
+      "name": "bus Racing MP",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
-      "name": "Midnight Car Racing",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+      "name": "Multi Robot 3",
+      "packageName": "com.robot.transform.multi.ek",
+      "targetAsin": "B0F41DN1CD",
+      "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
-      "name": "Midnight Car Racing",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/57k2jn.mp4"
+      "name": "Bus Racing MP",
+      "packageName": "com.sh.bus.drive.school",
+      "targetAsin": "B0DJ6MLS94",
+      "storeUrl": "https://www.amazon.com/Driving-Simulator-Coach-Passengers-School/dp/B0DJ6MLS94",
+      "rewardedVideoURL": "https://files.catbox.moe/isyhb0.mp4"
     },
     {
-      "name": "Pizza Delivery Sim OL",
-      "packageName": "com.delivery.pidzaa.rydx",
-      "targetAsin": "B0GJ3BDYQ5",
-      "storeUrl": "https://www.amazon.com/Pizza-Delivery-Simulator-Food-Bike/dp/B0GJ3BDYQ5",
-      "rewardedVideoURL": "https://files.catbox.moe/x6mgat.mp4"
+      "name": "Tzar Shooting",
+      "packageName": "com.gd.tzr.shot.game",
+      "targetAsin": "B0FGVSMGYN",
+      "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
+      "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
     },
     {
-      "name": "Superhero Car Racing OL",
-      "packageName": "com.dts.open.world.fight.brainrot",
-      "targetAsin": "B0GFF6GCKY",
-      "storeUrl": "https://www.amazon.com/Superhero-Mega-Stunt-Racing-Games/dp/B0GFF6GCKY",
-      "rewardedVideoURL": "https://files.catbox.moe/rfgca8.mp4"
+      "name": "Tzar Shooting",
+      "packageName": "com.gd.tzr.shot.game",
+      "targetAsin": "B0FGVSMGYN",
+      "storeUrl": "https://www.amazon.com/Offline-FPS-Shooting-Games-Critical/dp/B0FGVSMGYN",
+      "rewardedVideoURL": "https://files.catbox.moe/1zqv14.mp4"
     },
     {
-      "name": "Midnight Car Racing",
-      "packageName": "com.car.racing.midnight.dts",
-      "targetAsin": "B0GX34M692",
-      "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
-      "rewardedVideoURL": "https://files.catbox.moe/6bmh8p.mp4"
+      "name": "Superhero Ninja MP",
+      "packageName": "com.appcoreacs.iphone5slockscreenpro",
+      "targetAsin": "B00KG4T83A",
+      "storeUrl": "https://www.amazon.com/HeroMan-Ninja-Rescue-Mission-game/dp/B00KG4T83A",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
     {
-      "name": "Bike Wheelie",
-      "packageName": "com.bike.wheeling.racing.master.dts",
-      "targetAsin": "B0GMJNQHKY",
-      "storeUrl": "https://www.amazon.com/Bike-Wheelie-Stunt-Rider-Extreme/dp/B0GMJNQHKY",
-      "rewardedVideoURL": "https://files.catbox.moe/k2a5hw.mp4"
+      "name": "Multi Robot 3",
+      "packageName": "com.robot.transform.multi.ek",
+      "targetAsin": "B0F41DN1CD",
+      "storeUrl": "https://www.amazon.com/Super-Multi-Robot-Transform-Battle-Shooting/dp/B0F41DN1CD",
+      "rewardedVideoURL": "https://files.catbox.moe/hwfzo0.mp4"
     },
-    {
-      "name": "Street Gangster OL",
-      "packageName": "com.gangster.crime.game.rog",
-      "targetAsin": "B0FY8FFCZR",
-      "storeUrl": "https://www.amazon.com/Real-Crime-Theft-Shooting-Action/dp/B0FY8FFCZR",
-      "rewardedVideoURL": "https://files.catbox.moe/lajkl3.mp4"
-    },
-    {
-      "name": "AirPlane Simulator",
-      "packageName": "com.ikk.flight.pilot.airplane.games",
-      "targetAsin": "B0BFQPLZS1",
-      "storeUrl": "https://www.amazon.com/Airplane-Simulator-Landing-Adventure-Games/dp/B0BFQPLZS1",
-      "rewardedVideoURL": "https://files.catbox.moe/8odv11.mp4"
+   {
+      "name": "Tractor Farming MP",
+      "packageName": "com.hs.farming.tractor.game",
+      "targetAsin": "B0DJKCNXBV",
+      "storeUrl": "https://www.amazon.com/Farming-Tractor-Driving-Harvest-Simulator/dp/B0DJKCNXBV",
+      "rewardedVideoURL": "https://files.catbox.moe/isyhb0.mp4"
     }
   ]
 }
